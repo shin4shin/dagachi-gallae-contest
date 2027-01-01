@@ -1,0 +1,522 @@
+[
+ {
+  "city": "교토",
+  "name": "GRAX 교토 루리케이",
+  "jp": "GRAX 京都るり渓",
+  "id": "0d47c634-02be-4724-b347-5ed9a6aa14fd",
+  "key": "places-campsites",
+  "cat": "캠핑",
+  "rank": 8,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "가마이하마",
+  "jp": "蒲井浜",
+  "id": "992d8b07-a164-4bf5-913a-a76b8da7a957",
+  "key": "places-travel-beaches",
+  "cat": "해변",
+  "rank": 12,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "가마이하마",
+  "jp": "蒲井浜海水浴場",
+  "id": "6cf76f16-deb2-4b08-92be-d87213aa60bd",
+  "key": "places-travel-beaches",
+  "cat": "해변",
+  "rank": 44,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "가즈라노하마",
+  "jp": "葛野浜",
+  "id": "7c821afb-98cd-47b6-9519-c2de24dfbd30",
+  "key": "places-travel-beaches",
+  "cat": "해변",
+  "rank": 21,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "가즈라노하마",
+  "jp": "葛野浜海水浴場",
+  "id": "a78adf03-1b55-4167-b0bb-7d6dee748275",
+  "key": "places-travel-beaches",
+  "cat": "해변",
+  "rank": 43,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "고토히키하마",
+  "jp": "琴引浜",
+  "id": "d9e844ad-21e5-4b04-a2ba-3b5f1d5931d1",
+  "key": "places-travel-beaches",
+  "cat": "해변",
+  "rank": 37,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "교토 가모가와",
+  "jp": "京都の鴨川",
+  "id": "88654e0d-264e-47d2-85b4-3cf1fb0f3057",
+  "key": "places-sports",
+  "cat": "스포츠",
+  "rank": 57,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "교토 야마시로 자전거길",
+  "jp": "京都やましろ茶いくるライン",
+  "id": "399cf804-a7ba-4ae9-ab39-055dd071de1b",
+  "key": "places-sports",
+  "cat": "스포츠",
+  "rank": 38,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "교토국립박물관",
+  "jp": "京都国立博物館",
+  "id": "cb32d3ff-8479-40b0-80be-669246191699",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 50,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "교토시교세라미술관",
+  "jp": "京都市京セラ美術館",
+  "id": "656cef8b-f05e-4da2-9715-8c48bf41bc3d",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 93,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "교토철도박물관",
+  "jp": "京都鉄道博物館",
+  "id": "7303fa31-192c-4de0-80cc-a82e9f7e5345",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 17,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "금각사",
+  "jp": "金閣寺",
+  "id": "17f5855e-a4a5-4d07-8bd6-e3106d9f5a42",
+  "key": "places-travel-attractions",
+  "cat": "관광명소",
+  "rank": 73,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "금각사",
+  "jp": "金閣寺",
+  "id": "17f5855e-a4a5-4d07-8bd6-e3106d9f5a42",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 67,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "기온",
+  "jp": "祇園",
+  "id": "f852579e-eeb2-4361-be51-5c40c297be12",
+  "key": "places-travel-attractions",
+  "cat": "관광명소",
+  "rank": 24,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "기타노텐만구",
+  "jp": "北野天満宮",
+  "id": "a9154b03-6ad9-469a-8dc8-0133bb501f4e",
+  "key": "places-travel-attractions",
+  "cat": "관광명소",
+  "rank": 120,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "니시키시장",
+  "jp": "錦市場",
+  "id": "9115e089-12ce-4e7f-b2c4-857e1c349af1",
+  "key": "places-shopping",
+  "cat": "쇼핑",
+  "rank": 15,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "니시키시장",
+  "jp": "錦市場商店街",
+  "id": "61fc0dcc-31cb-462e-b933-8c25f8c3773e",
+  "key": "places-shopping",
+  "cat": "쇼핑",
+  "rank": 27,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "단고반도",
+  "jp": "丹後半島",
+  "id": "e1e617f1-78c4-44bc-b392-b6653e507340",
+  "key": "places-sports",
+  "cat": "스포츠",
+  "rank": 42,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "뵤도인",
+  "jp": "平等院",
+  "id": "b3cf33a1-052d-4929-850e-fca67f5ef96d",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 84,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "쇼텐쿄",
+  "jp": "小天橋",
+  "id": "9b53cfca-ff97-49a6-be4e-a4965d687e2f",
+  "key": "places-travel-beaches",
+  "cat": "해변",
+  "rank": 16,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "신쿄고쿠상점가",
+  "jp": "新京極商店街",
+  "id": "ff334974-eacb-4c9b-851e-ecd0237517f5",
+  "key": "places-shopping",
+  "cat": "쇼핑",
+  "rank": 14,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "아라시야마",
+  "jp": "嵐山",
+  "id": "276a4c74-d2d6-4f30-8829-a9095e53ef5d",
+  "key": "places-travel-attractions",
+  "cat": "관광명소",
+  "rank": 25,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "아마노하시다테",
+  "jp": "天橋立",
+  "id": "ecbebf7f-652c-4b6f-bb01-4fe0330fb0a5",
+  "key": "places-travel-attractions",
+  "cat": "관광명소",
+  "rank": 133,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "아사히그룹오야마자키산장미술관",
+  "jp": "アサヒグループ大山崎山荘美術館",
+  "id": "7f1fa7a1-7b40-470f-908d-eebad5ac6ea2",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 77,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "엔코지",
+  "jp": "圓光寺",
+  "id": "35ba7b7c-e3c9-4610-8d42-e7c242ac93aa",
+  "key": "places-travel-attractions",
+  "cat": "관광명소",
+  "rank": 128,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "청수사",
+  "jp": "清水寺",
+  "id": "d21e0170-96b3-4a48-b177-fc99300bde0b",
+  "key": "places-travel-attractions",
+  "cat": "관광명소",
+  "rank": 16,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "청수사",
+  "jp": "清水寺",
+  "id": "d21e0170-96b3-4a48-b177-fc99300bde0b",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 19,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "후시미이나리대사",
+  "jp": "伏見稲荷大社",
+  "id": "5b8eba17-d45c-4ab3-93ef-e30b11c65852",
+  "key": "places-travel-attractions",
+  "cat": "관광명소",
+  "rank": 76,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "교토",
+  "name": "후시미이나리대사",
+  "jp": "伏見稲荷大社",
+  "id": "5b8eba17-d45c-4ab3-93ef-e30b11c65852",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 11,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "USJ",
+  "jp": "USJ",
+  "id": "572c5718-7656-4ab1-a8a5-79506361771d",
+  "key": "places-travel-attractions",
+  "cat": "관광명소",
+  "rank": 118,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "USJ",
+  "jp": "USJ",
+  "id": "572c5718-7656-4ab1-a8a5-79506361771d",
+  "key": "places-entertainment",
+  "cat": "테마파크·레저",
+  "rank": 1,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "가이유칸",
+  "jp": "海遊館",
+  "id": "9e0b986c-69d4-4bff-94f6-d1c7ddc3d115",
+  "key": "places-entertainment",
+  "cat": "테마파크·레저",
+  "rank": 3,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "구로몬시장",
+  "jp": "黒門市場",
+  "id": "dea3a310-783e-4c44-b7ed-dba16a2edfd5",
+  "key": "places-shopping",
+  "cat": "쇼핑",
+  "rank": 26,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "국립국제미술관",
+  "jp": "国立国際美術館",
+  "id": "d0ad2560-716c-4646-a48e-89697102ac6c",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 96,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "국립민족학박물관",
+  "jp": "国立民族学博物館",
+  "id": "ba761ba5-1955-4fe9-a352-8093d0734a2d",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 16,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "덴진바시스지상점가",
+  "jp": "天神橋筋商店街",
+  "id": "59849ae8-f6a2-43f6-8062-9bb9706fe33c",
+  "key": "places-shopping",
+  "cat": "쇼핑",
+  "rank": 4,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "도톤보리",
+  "jp": "道頓堀",
+  "id": "ef30c0ba-0c5f-4c66-a36b-18d6ea69093e",
+  "key": "places-travel-attractions",
+  "cat": "관광명소",
+  "rank": 113,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "린쿠프리미엄아울렛",
+  "jp": "りんくうプレミアム・アウトレット",
+  "id": "8d6ba1bf-e1cd-4a72-b1b8-b7e7e0849663",
+  "key": "places-shopping",
+  "cat": "쇼핑",
+  "rank": 7,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "센바야시상점가",
+  "jp": "千林商店街",
+  "id": "d8f8dc6b-9f22-4b42-91de-0ab12008eea4",
+  "key": "places-shopping",
+  "cat": "쇼핑",
+  "rank": 41,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "신사이바시스지상점가",
+  "jp": "心斎橋筋商店街",
+  "id": "52713e71-cc43-4db2-ba7e-9a0973b743f4",
+  "key": "places-shopping",
+  "cat": "쇼핑",
+  "rank": 11,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "아베노하루카스미술관",
+  "jp": "あべのハルカス美術館",
+  "id": "3949cd83-931c-473d-bf48-e0518c3dc4a0",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 33,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "오사카나카노시마미술관",
+  "jp": "大阪中之島美術館",
+  "id": "e57a1586-dee6-42a8-9a15-e43b7fdfdacc",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 88,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "오사카성",
+  "jp": "大阪城",
+  "id": "6f9d8a90-8c80-4edb-a57e-4e1bd0929b94",
+  "key": "places-travel-attractions",
+  "cat": "관광명소",
+  "rank": 117,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "오사카성",
+  "jp": "大阪城",
+  "id": "6f9d8a90-8c80-4edb-a57e-4e1bd0929b94",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 42,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "오사카시립자연사박물관",
+  "jp": "大阪市立自然史博物館",
+  "id": "e5a21f0c-d26f-46f0-91c4-3c12d35441d8",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 108,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "우메다",
+  "jp": "梅田",
+  "id": "1fe0c2fb-c239-4e0a-93e9-aff9ba7daff1",
+  "key": "places-shopping",
+  "cat": "쇼핑",
+  "rank": 37,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "우시타키온천 시키마쓰리",
+  "jp": "牛滝温泉 四季まつり -FOREST GLAMPING-",
+  "id": "c1257f54-b752-44dd-96f4-2ba71c36583a",
+  "key": "places-campsites",
+  "cat": "캠핑",
+  "rank": 40,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "이와와키산",
+  "jp": "岩湧山",
+  "id": "4a8f8306-a4e7-45ae-9b29-7352ce0dab3f",
+  "key": "places-travel-mountains",
+  "cat": "산·등산",
+  "rank": 42,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "치하야혼도 등산로",
+  "jp": "千早本道コース",
+  "id": "c679e757-939e-4ae3-8bf1-be86abce1fee",
+  "key": "places-travel-mountains",
+  "cat": "산·등산",
+  "rank": 41,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "컵누들뮤지엄 오사카이케다",
+  "jp": "カップヌードルミュージアム 大阪池田",
+  "id": "0a344e5b-260f-4288-ad5e-f1ea67a714bd",
+  "key": "places-cultural",
+  "cat": "문화명소",
+  "rank": 91,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "팜가든 마이시마",
+  "jp": "パームガーデン舞洲",
+  "id": "f52a6dd2-4485-4542-9c45-5a9ca7bffdf1",
+  "key": "places-campsites",
+  "cat": "캠핑",
+  "rank": 29,
+  "week": "2026-11-29"
+ },
+ {
+  "city": "오사카",
+  "name": "히라카타파크",
+  "jp": "ひらかたパーク",
+  "id": "f060f474-b6c6-42b6-afe0-ab20a4d1962f",
+  "key": "places-entertainment",
+  "cat": "테마파크·레저",
+  "rank": 49,
+  "week": "2026-11-29"
+ }
+]

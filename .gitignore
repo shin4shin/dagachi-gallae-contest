@@ -1,0 +1,13 @@
+.env
+rooms.sqlite*
+regions.sqlite*
+
+node_modules/
+
+translations.sqlite*
+
+.flight-cache/
+
+.env.*
+!.env.example
+*.sqlite-journal
